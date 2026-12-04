@@ -1,6 +1,6 @@
 # syshealth
 
-A fast, lightweight Python CLI tool that checks if your Linux Mint / Ubuntu setup is healthy and ready to go—without needing to install any extra Python packages.
+A fast, lightweight Python CLI tool that checks if your Linux Mint / Ubuntu setup is healthy and ready to go without needing to install any extra Python packages.
 
 ## Why I built this
 Whenever a kernel update drops or you tweak GRUB configs, it's easy to forget a flag, miss running `update-grub`, or have Secure Boot / TPM / IOMMU act up. Along with those boot and security checks, it also runs a few simple system diagnostics (like RAM and root disk space) so you can spot obvious bottlenecks in one command instead of running separate checks every time.
